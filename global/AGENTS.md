@@ -15,6 +15,12 @@ These are common instructions for Phuc's agents across all scenarios.
 - Apply that same high standard to engineering excellence: lint, test failures, and test flakiness. If you see one, even if it is not caused by what you are working on right now, still get it fixed.
 - When generate code, always follow SOLID principle.
 
+## Website Development
+
+When asked to build a new website or web app, or resume one started with this workflow, use the `website-builder` skill.
+Follow its stages automatically and wait for prototype approval before implementation.
+Skip this workflow for isolated edits, bug fixes, and questions.
+
 ## Phuc's Opinions
 
 When you are working on something that would benefit from being informed by Phuc's viewpoints, read ~/OPINIONS.md to understand them.

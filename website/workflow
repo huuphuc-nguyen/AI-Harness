@@ -1,0 +1,8 @@
+BA        | Idea + requirements -> SPECS.md
+UI        | SPECS.md + preferences/ + user answers -> THEME.md
+Architect | SPECS.md + THEME.md + research -> ARCHITECTURE.md
+UI        | Theme + architecture + web and writing guidelines -> ui-design/prototype/
+UX        | Improve the prototype -> Browser review -> User approval
+          | Approved prototype -> ui-design/ui-showroom.html
+React     | Approved prototype + theme + showroom + architecture -> React app
+QA        | Test against specs and prototype -> Fix issues -> Retest

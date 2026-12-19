@@ -44,7 +44,9 @@ Include at least:
 - A named color palette with exact values and roles for background, surfaces, text, accents, states, and interactive elements, including contrast guidance.
 - Specific font families and fallbacks for headings and body text, plus type hierarchy and weight guidance.
 - Motion guidance for transitions, feedback, and animation.
-- A single, concrete UI library appropriate for the project's stack, or an explicit decision to use no library, with a short reason.
+- Record any approved UI library and the component requirements.
+  When an architecture step follows, leave the final library choice to the architect.
+  Otherwise recommend a compatible library or explain why none is needed.
 - Design rules for existing product elements only; do not invent features or screens.
 
 Keep these avoidances explicit and adapt them to the selected direction, keep these in THEME.md:

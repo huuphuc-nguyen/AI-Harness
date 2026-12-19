@@ -1,11 +1,12 @@
-﻿---
+---
 name: ux-design
 description: Audit and improve the UI design to enhance the project's user experience.
 ---
 
 # UX Design
 
-Audit the UI design in `theme.md` and recommend improvements that enhance the project's design and user experience. Use this skill only after `theme.md` exists.
+Use this skill after `THEME.md` exists.
+Review the design against `THEME.md` and suggest ways to improve the user experience.
 
 ## UX Principles
 
